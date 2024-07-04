@@ -18,3 +18,10 @@ Spring에서 관리하는 물리적 트랜잭션과 논리적 트랜잭션의 �
 
 * 트랜잭션 전파속성
 
+1. REQUIRED
+2. REQUIRED_NEW
+3. SUPPORTS
+4. NOT_SUPPORTS
+5. NEVER
+6. NESTED
+7. MANDATORY
