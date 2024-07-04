@@ -18,10 +18,10 @@ Spring에서 관리하는 물리적 트랜잭션과 논리적 트랜잭션의 �
 
 * 트랜잭션 전파속성
 
-1. REQUIRED
-2. REQUIRED_NEW
-3. SUPPORTS
-4. NOT_SUPPORTS
-5. NEVER
-6. NESTED
-7. MANDATORY
+1. REQUIRED : 현재 트랜잭션이 있다면 같이 진행되고 없다면 새로운 트랜잭션을 만든다. 
+2. REQUIRED_NEW : 진행 중인 트랜잭션이 있더라도 새롭게 트랜잭션을 만든다. 
+3. SUPPORTS : 현재 트랜잭션이 있다면 같이 진행되고 없다면 트랜잭션 자체가 실행되지 않는다. 
+4. NOT_SUPPORTS : 트랜잭션 존재여부가 상관없음
+5. NEVER : 트랜잭션 없이 실행 있다면 예외 발생
+6. NESTED : 현재 트랜잭션이 존재하면 중첩된 트랜잭션 내에 실행되고, 없다면 새로 생성
+7. MANDATORY : 트랜잭션이 활성화 되고 있는 상태여야한다. 없다면 TransactionRequiredException 예외가 발생
